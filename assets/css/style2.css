@@ -1,0 +1,50 @@
+* {
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+    font-family: cursive;
+
+}
+
+body {
+    text-align: center;
+
+    .card {
+        .title {
+            margin: 40px 0px 25px;
+        }
+
+        .full {
+            margin: 0 auto;
+            font-size: 18px;
+            max-width: 75vw;
+        }
+
+        .likes {
+            color: red;
+            margin: 16px 0px 20px;
+
+        }
+    }
+
+    button {
+        background-color: #1d14a0;
+        color: white;
+        height: 5vh;
+        width: 10vw;
+        border-radius: 50px;
+        border: 0px;
+        cursor: pointer;
+        margin: 20px 10px;
+        transition: 0.3s all ease-in-out;
+
+        &:hover {
+            background-color: #1d14a0c9;
+        }
+
+        &:focus {
+            background-color: #1d14a083;
+        }
+
+    }
+}

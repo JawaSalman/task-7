@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+    font-family: cursive;
+}
+
+#text,
+#title,
+#userid {
+    width: 15vw;
+    height: 30px;
+}
+
+#submit {
+    background-color: #1d14a0;
+    color: white;
+    height: 5vh;
+    width: 60px;
+    border-radius: 50px;
+    border: 0px;
+    cursor: pointer;
+    margin: 20px 10px;
+    transition: 0.3s all ease-in-out;
+
+    &:hover {
+        background-color: #1d14a0c9;
+    }
+
+    &:focus {
+        background-color: #1d14a083;
+    }
+
+}
+
+table {
+    width: 90%;
+    font-size: 14px;
+    text-align: center;
+    margin: 25px auto;
+    font-family: 'Courier New', Courier, monospace;
+    line-height: 25px;
+
+    .th {
+        margin: 0 auto;
+        font-family: 'Courier New', Courier, monospace;
+
+    }
+}
